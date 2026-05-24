@@ -1,0 +1,44 @@
+body {
+background-color: #3BD5FF;
+text-align: center;
+font-family: courier new;
+}
+
+h1 {
+background-color: #1B6073;
+margin-left: 250px;
+margin-right: 250px;
+border-radius: 75px;
+color: #3BD5FF;
+}
+
+ul {
+color: #103945;
+margin-bottom: 35px;
+}
+
+img {
+border-radius: 30px;
+}
+
+h3 {
+color: #103945;
+}
+
+li {
+margin-bottom: 20px;
+}
+
+.did-you-know {
+color: #3BD5FF;
+background-color: #103945;
+border-radius: 25px;
+font-style: italic;
+}
+
+a {
+background-color: #103945;
+color: #3BD5FF;
+padding: 15px;
+border-radius: 75px;
+}
